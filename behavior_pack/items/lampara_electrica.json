@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "electricidad:lampara_electrica",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "lampara_electrica",
+      "minecraft:display_name": {
+        "value": "L\u00e1mpara el\u00e9ctrica"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:block_placer": {
+        "block": "electricidad:lampara_electrica"
+      }
+    }
+  }
+}

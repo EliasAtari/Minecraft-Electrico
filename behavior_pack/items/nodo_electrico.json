@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "electricidad:nodo_electrico",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "nodo_electrico",
+      "minecraft:display_name": {
+        "value": "Nodo el\u00e9ctrico"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": {
+        "block": "electricidad:nodo_electrico"
+      }
+    }
+  }
+}

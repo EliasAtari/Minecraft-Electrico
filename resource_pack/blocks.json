@@ -1,0 +1,22 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "electricidad:nodo_electrico": {
+    "sound": "stone",
+    "textures": "nodo_electrico",
+    "isotropic": false
+  },
+  "electricidad:lampara_electrica": {
+    "sound": "stone",
+    "textures": "lampara_electrica",
+    "isotropic": false
+  },
+  "electricidad:convertidor_diferencial": {
+    "sound": "stone",
+    "textures": "convertidor_diferencial",
+    "isotropic": false
+  }
+}

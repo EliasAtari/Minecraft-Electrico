@@ -1,0 +1,17 @@
+{
+  "resource_pack_name": "Sistema Electrico",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "nodo_electrico": {
+      "textures": "textures/blocks/nodo_electrico"
+    },
+    "lampara_electrica": {
+      "textures": "textures/items/lampara_electrica"
+    },
+    "convertidor_diferencial": {
+      "textures": "textures/items/convertidor_diferencial"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "resource_pack_name": "Minecraft Electrico",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "lingote_aluminio": {
+      "textures": "textures/items/lingote_aluminio"
+    },
+    "lingote_plata": {
+      "textures": "textures/items/lingote_plata"
+    },
+    "lingote_alucobre": {
+      "textures": "textures/items/lingote_alucobre"
+    },
+    "cable_aluminio": {
+      "textures": "textures/items/cable_aluminio"
+    },
+    "cable_cobre": {
+      "textures": "textures/items/cable_cobre"
+    },
+    "cable_plata": {
+      "textures": "textures/items/cable_plata"
+    },
+    "cable_oro": {
+      "textures": "textures/items/cable_oro"
+    },
+    "cable_alucobre": {
+      "textures": "textures/items/cable_alucobre"
+    },
+    "mineral_plata": {
+      "textures": "textures/items/mineral_plata"
+    },
+    "mineral_aluminio": {
+      "textures": "textures/items/mineral_aluminio"
+    },
+    "lampara_electrica": {
+      "textures": "textures/items/lampara_electrica"
+    },
+    "convertidor_diferencial": {
+      "textures": "textures/items/convertidor_diferencial"
+    }
+  }
+}

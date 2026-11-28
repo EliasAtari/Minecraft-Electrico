@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "electricidad:lampara_electrica",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "electricidad:encendida": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "lampara_electrica",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      },
+      "minecraft:light_emission": 0
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('electricidad:encendida') == true",
+        "components": {
+          "minecraft:light_emission": 15
+        }
+      },
+      {
+        "condition": "q.block_state('electricidad:encendida') == false",
+        "components": {
+          "minecraft:light_emission": 0
+        }
+      }
+    ]
+  }
+}

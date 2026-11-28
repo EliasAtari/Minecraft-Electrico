@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electricidad:receta_cable_plata_v2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PPP",
+      "HHH"
+    ],
+    "key": {
+      "P": {
+        "item": "electricidad:lingote_plata"
+      },
+      "H": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "electricidad:cable_plata",
+      "count": 3
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electricidad:receta_cable_cobre_v2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "CCC",
+      "HHH"
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "H": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "electricidad:cable_cobre",
+      "count": 3
+    }
+  }
+}

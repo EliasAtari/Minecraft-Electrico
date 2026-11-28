@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electricidad:receta_cable_oro_v2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "OOO",
+      "HHH"
+    ],
+    "key": {
+      "O": {
+        "item": "minecraft:gold_ingot"
+      },
+      "H": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "electricidad:cable_oro",
+      "count": 3
+    }
+  }
+}

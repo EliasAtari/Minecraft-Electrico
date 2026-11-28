@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electricidad:receta_cable_alucobre_v2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "UUU",
+      "HHH"
+    ],
+    "key": {
+      "U": {
+        "item": "electricidad:lingote_alucobre"
+      },
+      "H": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "electricidad:cable_alucobre",
+      "count": 3
+    }
+  }
+}
